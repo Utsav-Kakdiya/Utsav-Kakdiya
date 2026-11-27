@@ -1,5 +1,24 @@
 # 💫 About Me:
-👋 Hi, I'm Utsav Kakdiya<br><br>I'm a Software Developer passionate about building practical solutions, exploring modern technologies, and solving complex problems through code.<br><br>My interests span Full-Stack Development, Data Structures & Algorithms, and Software Engineering. I enjoy working across the development stack, transforming ideas into functional applications, and understanding the logic behind efficient and scalable solutions.<br><br>A little about my journey:<br><br>💻 Experienced in working with Java, Python, C, JavaScript, and SQL.<br><br>🌐 Exploring full-stack development with React.js, Node.js, Express.js, and MongoDB.<br><br>🧩 Actively strengthening my problem-solving skills through Data Structures & Algorithms.<br><br>🚀 Building projects that turn concepts into practical, real-world applications.<br><br>📚 Continuously learning, experimenting, and refining my development skills.<br><br>💡 My Philosophy: Learn by Doing, Build with Purpose, and Improve Every Day.<br><br>I'm always open to learning, collaborating, and connecting with fellow developers!
+### 👋 Hi, I'm Utsav Kakdiya!
+
+I'm an aspiring Software Developer with a strong interest in building web applications, solving problems, and exploring new technologies.
+
+I enjoy turning ideas into functional applications and continuously improving my programming skills through hands-on projects and Data Structures & Algorithms.
+
+💻 **What I Do:**
+- Develop web applications using React.js, Node.js, Express.js, and MongoDB.
+- Work with programming languages like Java, Python, and C.
+- Practice Data Structures & Algorithms to strengthen my problem-solving skills.
+- Explore new technologies and build projects to turn my learning into practical experience.
+
+🚀 **Currently Focused On:**
+- Strengthening my DSA and problem-solving skills.
+- Improving my full-stack development knowledge.
+- Building practical projects and learning through real-world challenges.
+
+💡 **My Philosophy:** Learn by Doing, Build with Purpose, and Improve Every Day.
+
+I'm always open to learning, collaborating, and connecting with fellow developers!
 
 
 ## 🌐 Socials:
